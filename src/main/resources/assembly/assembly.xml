@@ -91,13 +91,6 @@
                 <include>tomcat-juli.jar</include>
             </includes>
         </fileSet>
-        <fileSet>
-            <directory>${project.build.directory}</directory>
-            <outputDirectory>src</outputDirectory>
-            <includes>
-                <include>tomcat-juli-sources.jar</include>
-            </includes>
-        </fileSet>
     </fileSets>
 
 </assembly>
